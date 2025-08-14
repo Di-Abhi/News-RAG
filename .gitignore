@@ -1,0 +1,35 @@
+# Ignore virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment variables (API keys, secrets)
+.env
+*.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore build/dist artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Ignore Streamlit cache & config (local only)
+.streamlit/
+
+# Ignore data and local storage (optional - keep if not needed in repo)
+chroma_store/
+data/
+
+# Ignore config files with sensitive info (optional)
+configs/
